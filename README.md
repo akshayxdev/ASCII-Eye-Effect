@@ -1,63 +1,89 @@
-# ASCII Video Converter
+# ASCII Eye Tracking Effect 👁️
 
-Convert Video and Images to ASCII form! Achieve Real-Time Color ASCII Rendering using NumPy Vectorization.
+A Python-based ASCII Eye Tracking Effect that detects facial landmarks, tracks eye movement, and transforms the eye region into animated ASCII characters.
 
-See this algorithm work on a webcam stream: https://github.com/AlexEidt/ASCII-Vision
+## ✨ Features
 
-## Usage
+- Real-time face and eye landmark detection
+- Eye-centred rotation
+- Smooth eye tracking
+- ASCII character rendering
+- Adjustable brightness and contrast
+- Slow-motion video playback
+- Continuous video looping
+- Stable tracking with temporary frame retention
 
-```
-positional arguments:
-  filename      File name of the input image.
-  output        File name of the output image.
+## 🛠️ Technologies Used
 
-optional arguments:
-  -h, --help    show this help message and exit
-  -chars CHARS  ASCII chars to use in media.
-  -r            Reverse the character order.
-  -f [F]        Font size.
-  -b [B]        Boldness of characters. Recommended boldness is 1/10 of Font size.
-  -bg [BG]      Background color. Must be either 255 for white or 0 for black.
-  -m M          Color to use for Monochromatic characters in "R,G,B" format.
-  -c            Clip characters to not go outside of image bounds.
-  -font [FONT]  Font to use.
-  -a            Add audio from the input file to the output file.
-  -q            Quality of the output video. (0-10), 0 worst, 10 best.
-```
+- Python
+- OpenCV
+- MediaPipe
+- NumPy
 
-Instead of a filename, a directory name can be used as the `filename` argument. All media in this directory will be converted to ASCII Form and be placed in a directory specified by the `output` argument. Note that this means if a directory is passed as the `filename` argument, the `output` argument must also be a directory and all media in `filename` must be either images and/or videos.
+## 📁 Project Structure
 
-## Dependencies
-
-* Python 3.7+
-* `imageio`
-* `imageio-ffmpeg`
-* `numpy`
-* `PIL`
-* `tqdm`
-
-```
-pip install numpy pillow tqdm imageio imageio-ffmpeg
+```text
+ASCII-Eye-Effect/
+│
+├── live_ascii.py
+├── README.md
+├── requirements.txt
+├── LICENSE
+└── .gitignore
 ```
 
-# Images
+## ⚙️ Installation
 
-<img src="Documentation/butterfly.jpg" alt="Butterfly" />
+Clone the repository:
 
-<img src="Documentation/butterfly-ascii-color.png" alt="Butterfly ASCII Color" />
+```bash
+git clone https://github.com/akshayxdev/ASCII-Eye-Effect.git
+```
 
-<img src="Documentation/butterfly-ascii-mono.png" alt="Butterfly ASCII Monochrome" />
+Navigate into the project:
 
+```bash
+cd ASCII-Eye-Effect
+```
 
-<img src="Documentation/houses.jpg" alt="Houses" />
+Install dependencies:
 
-<img src="Documentation/houses-ascii-color.png" alt="Houses ASCII Color" />
+```bash
+pip install -r requirements.txt
+```
 
-<img src="Documentation/houses-ascii-mono.png" alt="Houses ASCII Monochrome" />
+## 🎬 Setup
 
+1. Add your own video to the project folder.
+2. Rename the video to `video.mp4`.
+3. Make sure `VIDEO_PATH` in `live_ascii.py` is set to `video.mp4`.
 
-# Video
+## ▶️ Run the Project
 
-<img src="Documentation/donuts.gif" alt="Donuts">
+```bash
+python live_ascii.py
+```
 
-<img src="Documentation/donuts-ascii.gif" alt="Donuts ASCII">
+Press **Q** to exit the effect.
+
+## ⚡ Customization
+
+You can customize:
+
+- ASCII character density
+- Playback speed
+- Eye crop dimensions
+- Tracking smoothness
+- Rotation smoothness
+
+These settings are available at the beginning of `live_ascii.py`.
+
+## 👨‍💻 Author
+
+**Akshay Kashyap**
+
+GitHub: https://github.com/akshayxdev
+
+---
+
+If you like this project, consider giving it a ⭐ on GitHub!
